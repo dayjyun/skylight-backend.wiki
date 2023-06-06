@@ -1,4 +1,27 @@
 # Users
+As an unregistered user
+- I want to create an account
+   -So that I can request flights or create new flights
+
+As a registered user
+I want to log into my account
+So that I can request flights or create new flight
+
+As a registered user
+I want to view my account details
+So that I can see information for flights I have scheduled
+
+As a registered user
+I want to edit my profile
+So that I can keep my information up-to-date
+
+As a registered user
+I want to see a list of flights I have purchased
+So that I can keep track of the my previous and upcoming flights information 
+
+As a registered user
+I want to see a list of flights I have created
+So that I can keep track of the my previous and upcoming flights information
 
 
 # Flights
