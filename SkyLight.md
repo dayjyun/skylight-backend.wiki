@@ -17,13 +17,13 @@ As a registered user
 
 As a registered user
 - I want to see a list of flights I have purchased
-   - So that I can keep track of the my previous and upcoming flights information 
+   - So that I can keep track of my previous and upcoming flights information 
 
 As a registered user
-- I want to be able to become a pilot
-   - So that I can create flights and live my dream of being a pilot
+- I want to be able to become an admin 
+   - So that I have admin privileges such as creating flights
 
-As a registered user
+As an admin
 - I want to see a list of flights I have created
    - So that I can keep track of my previous and upcoming flights information
 
@@ -40,11 +40,11 @@ As an unregistered user
 - I want to get the details of an airport by its airport code
    - So that I can make the search more user friendly
 
-As a registered user and admin
+As an admin
 - I want to create a flight by specifying its origin
    - So that I can have interested users book the flight
 
-As a registered user and admin
+As an admin
 - I want to create a flight by specifying its destination
    - So that I can specify my flight path from origin to destination
 
@@ -68,3 +68,28 @@ As an unregistered user
 As a registered user
    - I want to purchase a ticket for an upcoming flight
       - So that I can reserve my spot for the upcoming flight
+
+As a flight admin
+- I want to delete a flight
+   - So that I can remove the flight from my list of flights scheduled
+
+As an unregistered user
+- I want to see a list of tickets available for the flight
+   - So that I can know what flights I can book
+
+As a registered user
+- I want to be able to book a flight
+   - So that my details are saved for the upcoming flight
+
+# Tickets
+As an unregistered user
+- I want to see details of an available ticket
+   - So that I can book the ticket for an upcoming flight
+
+As a ticket holder or flight admin
+- I want to delete a ticket
+   - So that I can remove the ticket from my list of flights booked or scheduled
+
+As a registered user
+- I want to book a flight
+   - So that I can add it to my list of flights I have booked
