@@ -65,10 +65,6 @@ As an unregistered user
    - I want to get information on a specific flight
       - So that I can see further details about the flight
 
-As a registered user
-   - I want to purchase a ticket for an upcoming flight
-      - So that I can reserve my spot for the upcoming flight
-
 As a flight admin
 - I want to delete a flight
    - So that I can remove the flight from my list of flights scheduled
@@ -77,9 +73,9 @@ As an unregistered user
 - I want to see a list of tickets available for the flight
    - So that I can know what flights I can book
 
-As a registered user
-- I want to be able to book a flight
-   - So that my details are saved for the upcoming flight
+As an admin
+- I want to create tickets available for a flight
+   - So that registered users can book the flight I have scheduled
 
 # Tickets
 As an unregistered user
@@ -91,5 +87,5 @@ As a ticket holder or flight admin
    - So that I can remove the ticket from my list of flights booked or scheduled
 
 As a registered user
-- I want to book a flight
-   - So that I can add it to my list of flights I have booked
+- I want to book a ticket for an upcoming flight
+   - So that I can add it to my list of flights I have booked and provide my details for the ticket
